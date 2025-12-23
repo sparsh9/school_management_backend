@@ -1,0 +1,19 @@
+default: &default
+  adapter: postgresql
+  encoding: unicode
+  pool: 5
+  username: logan
+#  password:
+  host: localhost
+
+development:
+  <<: *default
+  database: school_management_backend
+
+test:
+  <<: *default
+  database: school_management_backend_test
+
+production:
+  <<: *default
+  database: school_management_backend
